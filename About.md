@@ -1,5 +1,3 @@
-# About
-
 Hi! This is for current and future Jon to brainstorm the Timey GUI app. Super living, super WIP
 
 ## What is timey about?
