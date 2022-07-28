@@ -8,6 +8,6 @@ I want to create a GUI based time tracking application that won't make me feel a
 
 I'd like to get a lil app going where I can add timers, run them, and remove them at will. 
 
-## Look and Feel
+## How's it Gonna Look?
 
-I want Timey to have different watch faces, or themes, while adhering to a general look and feel.
+I want Timey to have different watch faces, or themes, while adhering to a general look and feel (i.e., I want it all to have the same design language).
