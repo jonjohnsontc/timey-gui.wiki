@@ -6,8 +6,15 @@ I want to create a GUI based time tracking application that won't make me feel a
 
 ## Current Plan
 
-I'd like to get a lil app going where I can add timers, run them, and remove them at will. 
+I'd like to get a lil app going where I can add timers, run them, and remove them at will. I think I should try and put together something that has a minimal theme, and achieves basic functionality:
+
+- Adding timers (unlimited? At least 10)
+- Timer history
+
+It should have system notifications, like the cli app does.
 
 ## How's it Gonna Look?
 
 I want Timey to have different watch faces, or themes, while adhering to a general look and feel (i.e., I want it all to have the same design language).
+
+After a timer finishes, when a user looks back at the screen, I'd like the app to give a refreshing animation and close with a positive message about finishing the timer.
