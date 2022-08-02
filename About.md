@@ -11,7 +11,7 @@ I'd like to get a lil app going where I can add timers, run them, and remove the
 - Adding timers (unlimited? At least 10)
 - Timer history
 
-It should have system notifications, like the cli app does.
+It should have system notifications, like the cli app does. And hot keys! New timers with n, search for a timer just by typing its name in an application window.
 
 ## How's it Gonna Look?
 
