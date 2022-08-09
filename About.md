@@ -15,6 +15,8 @@ It should have system notifications, like the cli app does. And hot keys! New ti
 
 ## How's it Gonna Look?
 
+Blueprints for v1 of timey can found here: https://www.figma.com/file/mX4ZQGAsF9F8PYdvuv7SSA/timey-gui?node-id=0%3A1
+
 I want Timey to have different watch faces, or themes, while adhering to a general look and feel (i.e., I want it all to have the same design language).
 
 After a timer finishes, when a user looks back at the screen, I'd like the app to give a refreshing animation and close with a positive message about finishing the timer.
